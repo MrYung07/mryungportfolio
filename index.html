@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MrYung_ | Portfolio</title>
+ <link rel="icon" type="image/png" href="img/avater.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sfondo Animato (Sfere + Griglia + Simboli di codice) -->
+  <div class="bg-animation">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="bg-grid"></div>
+    <div id="code-particles"></div>
+  </div>
+
+  <!-- Schermata di caricamento (Preloader con logo fisso) -->
+  <div id="loader">
+    <div class="loader-container">
+      <div class="loader-ring"></div>
+      <img src="img/avater.png" alt="MrYung_ Avatar" class="loader-avatar">
+    </div>
+    <p class="loader-text">Caricamento...</p>
+  </div>
+
+  <!-- Contenuto Principale -->
+  <main class="container" id="main-content">
+    
+    <!-- Sezione Profilo -->
+    <header class="profile-header">
+      <div class="avatar-wrapper">
+        <img src="img/avater.png" alt="MrYung_" class="profile-avatar">
+      </div>
+      <h1 class="username">MrYung_</h1>
+      <p class="subtitle">Web & Software Developer · Community Staff</p>
+    </header>
+
+    <!-- Sezione Chi Sono -->
+    <section class="about-section">
+      <h2 class="section-title">Chi sono</h2>
+      <div class="about-card">
+        <p class="about-text">
+          Ragazzo di <strong>18 anni</strong> amante della <strong>tecnologia</strong> e dello <strong>sviluppo web</strong>. Mi appassiona tutto ciò che riguarda l'informatica, la creazione di software e plugin, e il <strong>lavoro in team</strong> per far crescere progetti e community online.
+        </p>
+        <div class="skills-tags">
+          <span class="tag">💻 Sviluppo Web</span>
+          <span class="tag">🧩 Plugin</span>
+          <span class="tag">⚙️ Software</span>
+          <span class="tag">🤝 Lavoro in Team</span>
+          <span class="tag">🛡️ Staff & Management</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione Staff Attivo -->
+    <section class="staff-section">
+      <h2 class="section-title">Staff Attivo</h2>
+      
+      <div class="cards-grid">
+        <!-- Card SpainMC -->
+        <a href="https://discord.gg/3zWxRfpY7y" target="_blank" rel="noopener noreferrer" class="card">
+          <img src="img/logospain.png" alt="SpainMC Logo" class="card-logo">
+          <div class="card-info">
+            <h3>SpainMC</h3>
+            <span class="role-badge founder">Founder</span>
+          </div>
+          <span class="arrow">↗</span>
+        </a>
+
+        <!-- Card Minecraft Italia -->
+        <a href="https://discord.gg/6HTtGHQGum" target="_blank" rel="noopener noreferrer" class="card">
+          <img src="img/logomcitalia.png" alt="Minecraft Italia Logo" class="card-logo">
+          <div class="card-info">
+            <h3>Minecraft Italia</h3>
+            <span class="role-badge collab">Collaboratore</span>
+          </div>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer / Avviso No DM -->
+    <footer class="footer">
+      <div class="no-dm-badge">
+        <span class="dot"></span>
+        Non supporto i DM (Direct Messages chiusi)
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
